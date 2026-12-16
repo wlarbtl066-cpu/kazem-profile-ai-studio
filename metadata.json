@@ -1,0 +1,6 @@
+{
+  "name": "kazem — Telegram Profile",
+  "description": "Personal Telegram profile and channel links for kazem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
